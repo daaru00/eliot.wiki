@@ -1,6 +1,6 @@
 ## Deploy the application
 
-Click on the top right link [Deploy it](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=eliot&templateURL=https://s3-eu-west-1.amazonaws.com/eliot-cloudformation/template.json), this will bring you to CloudFormation stack deploy procedure.
+Click on [this link](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=eliot&templateURL=https://s3-eu-west-1.amazonaws.com/eliot-cloudformation/template.json), this will bring you to CloudFormation stack deploy procedure.
 
 ## OAuth configurations
 

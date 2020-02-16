@@ -27,7 +27,7 @@ Alexa will directly use a Lambda function without using the API Gateway endpoint
 
 When one of the IoT Thing change the state outside this system you have to push a message into a specific SNS topic and a Lambda will automatically send this changes to Google Home or Alexa, this in order to trigger theirs routines. In the same way, when you change some IoT Thing attribute like name or type the devices list can be synchronize in the same way without disconnect and re-connect the integration.
 
-[[assets/imgs/infrastructure-notify-state.png]]
+[[assets/imgs/infrastructure-notificate-state.png]]
 
 ## Device lists
 

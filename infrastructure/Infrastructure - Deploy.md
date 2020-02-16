@@ -1,0 +1,57 @@
+## Deploy the application
+
+Click on the top right link [Deploy it](https://console.aws.amazon.com/cloudformation/home#/stacks/new?stackName=eliot&templateURL=https://s3-eu-west-1.amazonaws.com/eliot-cloudformation/template.json), this will bring you to CloudFormation stack deploy procedure.
+
+## OAuth configurations
+
+Go to **Specify Details** section and fill the first section **OAuth Credentials**, a valid option could be an online string generator like [random-string-generator](http://www.unit-conversion.info/texttools/random-string-generator/) or using `pwgen` command:  
+```bash
+pwgen -n 20 # for ClientId parameter
+pwgen -n 40 # for ClientSecret parameter 
+```
+[[assets/imgs/stack-oauth.png]]
+
+## Google Home configurations
+
+[[assets/imgs/stack-google-home.png]]
+
+### Project ID
+
+If you want to connect Google Home fill this section, grab your project id from the [developer console](https://console.actions.google.com) url, you should be on a URL like `https://console.actions.google.com/u/0/project/aaaaaa-00000/overview` where `aaaaaa-00000` is your project id.
+
+Copy it and valorize the **GoogleProjectId** stack parameter.
+
+### API Key
+
+To create a Google API Key required for proactive notification on devices lists change go to [Cloud Platform Console](https://console.cloud.google.com/project), then go to the Projects page. Select the project that matches your smart home project id.
+
+Enable the [Google HomeGraph API](https://console.cloud.google.com/apis/api/homegraph.googleapis.com/overview).
+
+Generate an API key. From the left navbar, select **Credentials** under **APIs & Services**. Click the **Create Credentials** button and select API key. 
+
+Now you can see and copy the **API key**, then valorize the **GoogleAPIKey** stack parameter.
+
+## Alexa configurations
+
+[[assets/imgs/stack-alexa.png]]
+
+### Skill ID
+
+Got to **Build** tab and get your Skill id from the section **2. Smart Home service endpoint** aside **Your Skill ID** label. 
+It should be an ARN, similar to `amzn1.ask.skill.aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaa`, copy it and set **AlexaSkillId** stack parameter.
+
+### Notification Endpoint
+
+Got to **Build** tab and click on the link **Permissions** from the left menu. Enable the **Send Alexa Events** checkbox and copy the **Client Id** and **Client Secret** values into respective stack parameter.
+
+[[assets/imgs/alexa-premissions.png]]
+
+Select the **AlexaEndpoint** closer to you, pay attention to this configuration, Alexa authentication is [regional dependent](https://developer.amazon.com/it/docs/smarthome/send-events-to-the-alexa-event-gateway.html#endpoints), so if you select the wrong configuration the application will not be able to send events to Alexa endpoint.
+
+## Review and create
+
+Proceed to **Review** section and tick the **Capabilities** checkbox:
+
+[[assets/imgs/stack-acknowledge.png]]
+
+then press the **Create** button and wait for deploy.

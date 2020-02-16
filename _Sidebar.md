@@ -32,4 +32,4 @@
 
 ***
 
-[Manage your devices](Device-Managment)
+[Manage your devices](Devices-Managment)

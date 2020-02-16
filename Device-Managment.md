@@ -1,8 +1,3 @@
----
-title: Overview
-lang: en-US
----
-
 You should be familiar with [AWS IoT Core](https://aws.amazon.com/iot-core/) service, this will allow you to control your device connected to Google Home end/or Alexa. You have to implement the device [Shadow](https://docs.aws.amazon.com/iot/latest/developerguide/device-shadow-data-flow.html) updates on your RaspberryPI or Arduino.
 
 Here a basic example how to use this service on a RaspberryPI using NodeJS: [aws-iot-example](https://github.com/daaru00/aws-iot-example)

@@ -1,38 +1,38 @@
-[Overview](Home)
+[**Overview**](Home)
 
 ***
 
-[Create Integrations](Create-Integrations)
+[**Create Integrations**](Create-Integrations)
 
-> [Google](Create-Integrations---Google)
+[Google](Create-Integrations---Google)
 
-> [Alexa](Create-Integrations---Alexa)
-
-***
-
-[Infrastructure](Infrastructure)
-
-> [Deploy](Infrastructure---Deploy)
+[Alexa](Create-Integrations---Alexa)
 
 ***
 
-[Connect](Connect)
+[**Infrastructure**](Infrastructure)
 
-> [Google](Connect---Google)
-
-> [Alexa](Connect---Alexa)
+[Deploy](Infrastructure---Deploy)
 
 ***
 
-[Account Linking](Account-Linking)
+[**Connect**](Connect)
 
-> [Google](Account-Linking---Google)
+[Google](Connect---Google)
 
-> [Alexa](Account-Linking---Alexa)
+[Alexa](Connect---Alexa)
 
 ***
 
-[Manage your devices](Devices-Managment)
+[**Account Linking**](Account-Linking)
+
+[Google](Account-Linking---Google)
+
+[Alexa](Account-Linking---Alexa)
+
+***
+
+[**Manage your devices**](Devices-Managment)
 
 [Supported Devices](Devices-Managment---Devices)
 

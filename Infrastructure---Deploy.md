@@ -31,6 +31,14 @@ Generate an API key. From the left navbar, select **Credentials** under **APIs &
 
 Now you can see and copy the **API key**, then valorize the **GoogleAPIKey** stack parameter.
 
+### JWT Token
+
+In order to report Thing's state changes is required to create a JWT token to use Google HomeGraph API as an authenticated user. In the [Cloud Platform Console](https://console.cloud.google.com/project), go to the Create [service account key page](https://console.cloud.google.com/apis/credentials/serviceaccountkey).
+
+From the **Service account** list, select **New service account**, then in the **Service account name** field enter a name and in the **Service account ID** field enter a ID. From the **Role** list, select **Service Accounts > Service Account Token Creator** and for **Key type** select the **JSON** option.
+
+When click on **Create** button a download will start with the JWT token content, open that file and copy the content into **GoogleJWT** stack parameter.
+
 ## Alexa configurations
 
 [[assets/imgs/stack-alexa.png]]

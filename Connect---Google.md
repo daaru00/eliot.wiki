@@ -1,16 +1,16 @@
 # Google Home
 ## Setup Fulfillment endpoint
 
-On the left menu under **Build** select **Actions**, you will see a button named **Add your first action**
+On the left menu under **Build** select **Actions**, then click on **Add your first action**
 
 [[assets/imgs/google-home-create-action.png]]
 
-A fulfillment setup configuration will appear, so enter the Stack output name **GoogleHomeFulfillmentEndpoint** (is an URL) and press done.
+The fulfillment setup configuration will appear, so enter the Stack output **GoogleHomeFulfillmentEndpoint** (is an URL) and press done.
 
 [[assets/imgs/google-home-fulfillment-url.png]]
 
 ## Activate test
 
-Click on **TEST** button to activate the Action test for your account.
+Click on **TEST** button to activate the Action for your account.
 
 [[assets/imgs/google-action-test.png]]

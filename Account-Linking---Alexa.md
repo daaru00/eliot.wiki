@@ -1,7 +1,7 @@
 # Alexa
 ## Setup Alexa account linking
 
-Go to your Smart Home Skill dashboard from [developer console](https://developer.amazon.com/alexa/console/ask) and then go to **Account Linking** section.
+Go to your Smart Home Skill dashboard from [developer console](https://developer.amazon.com/alexa/console/ask) and then proceed to **Account Linking** section.
 
 ## Account Linking
 

@@ -2,7 +2,7 @@
 
 ## Create a new Project
 
-Create a new project on [developer console](https://console.actions.google.com), once logged use **Add/import project** button create a new project. When prompted insert **language** and **country** with the desired values:
+Create a new project on [developer console](https://console.actions.google.com), once logged use **Add/import project** button to create a new project. When prompted insert **language** and **country** with the desired values:
 
 [[assets/imgs/google-new-project.png]]
 

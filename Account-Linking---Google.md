@@ -34,6 +34,6 @@ Leave empty
 
 ## Section: Testing instructions
 
-Insert any value, for example: *nope*. This actions will not submitted for Google approval so will not be tested.
+Insert any value, for example: *nope*. This actions will not be submitted for Google approval so will not be tested.
 
 [[assets/imgs/google-account-linking-testing.png]]

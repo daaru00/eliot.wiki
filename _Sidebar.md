@@ -33,3 +33,9 @@
 ***
 
 [Manage your devices](Devices-Managment)
+
+[Supported Devices](Devices-Managment---Devices)
+
+[Device Notifications](Devices-Managment---Notifications)
+
+[Device Shadow](Devices-Managment---Shadow)

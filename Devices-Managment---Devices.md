@@ -219,9 +219,7 @@ Additional Thing's attribute:
 **bufferRangeCelsius**: integer, number of degree to increase or decrease when asking "colder" or "hotter"
 **availableThermostatModes**: string, comma-separated list of supported thermostat modes
 
-::: warning
 Not every modes are supported by Alexa (follow [this link](https://developer.amazon.com/docs/device-apis/alexa-property-schemas.html#thermostat-mode-values), use the value in lowercase) or Google Home (follow [this link](https://developers.google.com/actions/smarthome/traits/temperaturesetting))
-:::
 
 ## Sprinkler
 

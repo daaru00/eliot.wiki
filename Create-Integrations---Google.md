@@ -1,5 +1,11 @@
 # Google Home
 
+## Google Developers Console
+
+To create a Google Smart home Action you have to login to [Action on Google](https://console.actions.google.com), you can login using your Google account.
+
+[[assets/imgs/google-developer-console.png]]
+
 ## Create a new Project
 
 Create a new project on [developer console](https://console.actions.google.com), once logged use **Add/import project** button to create a new project. When prompted insert **language** and **country** with the desired values:

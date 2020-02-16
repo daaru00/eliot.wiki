@@ -1,3 +1,5 @@
+# Eliot
+
 IoT Home Automation bridge for AWS IoT Core and your home assistants Google Home and Alexa.
 
 #### Made from developers for developers

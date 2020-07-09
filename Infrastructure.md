@@ -15,7 +15,7 @@ An API Gateway endpoint will serve the OAuth2 authentication required for accoun
 
 [[assets/imgs/infrastructure-oauth.png]]
 
-### The IoT Core bridge 
+### The IoT Core bridge
 
 API Gateway also provide the Google Smart Home Action fulfillment, protected with the OAuth2 authentication. Here Google will ask for device state, change it, ask for all devices to synchronize.
 

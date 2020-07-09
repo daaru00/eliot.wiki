@@ -62,8 +62,8 @@ Select the **AlexaEndpoint** closer to you, pay attention to this configuration,
 
 ## Review and create
 
-Proceed to **Review** section and tick the **Capabilities** checkbox:
+Proceed to tick the **custom IAM roles and resource policies** checkbox:
 
-[[assets/imgs/stack-acknowledge.png]]
+[[assets/imgs/app-acknowledge.png]]
 
-then press the **Create** button and wait for deploy.
+then press the **Deploy** button and wait until deploy is completed.

@@ -1,6 +1,10 @@
 ## Deploy the application
 
-Click on [this link](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:eu-west-1:597720084096:applications/eliot), this will bring you to Serverless Application deploy procedure.
+Click on [this link](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:eu-west-1:597720084096:applications/eliot).
+
+Otherwise open [AWS Serverless Application Repository](https://console.aws.amazon.com/serverlessrepo/home?region=eu-west-1#/available-applications) and search it using keyword "eliot"
+
+[[assets/imgs/app-search.png]]
 
 ## OAuth configurations
 

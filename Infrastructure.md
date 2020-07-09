@@ -1,7 +1,13 @@
 
-These integration is created using Amazon Web Services using a complete serverless approach. API Gateway provide the HTTP endpoint for OAuth2 account linking and Google Smart Home Action fulfillment. Multiple Lambda function provide the bridge logic to map IoT Things as smart home devices.
+These integration is created using Amazon Web Services using a complete serverless approach. API Gateway provide the **HTTP endpoint for OAuth2 account linking** and **Google Smart Home Action fulfillment**. Multiple Lambda function provide the bridge logic to map IoT Things as smart home devices.
 
-In order to deploy this application you need an AWS account, if you don't have one register at [AWS Console](https://aws.amazon.com/en/console/). All the application is described with a CloudFormation template, so is really easy to deploy it, just few clicks.
+In order to deploy this application you need an AWS account, if you don't have one register at [AWS Console](https://aws.amazon.com/en/console/). 
+
+## Deploy it!
+
+This integration is published to [AWS Serverless Application Repository](https://aws.amazon.com/it/serverless/serverlessrepo/).
+
+Login to [AWS Console](https://aws.amazon.com/en/console/) and follow [deploy steps](Infrastructure---Deploy).
 
 ## The infrastructure
 

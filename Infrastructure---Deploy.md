@@ -6,6 +6,25 @@ Otherwise open [AWS Serverless Application Repository](https://console.aws.amazo
 
 [[assets/imgs/app-search.png]]
 
+## Parameters values
+
+All parameters can be configured as [SSM Parameter](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html) using a custom syntax appending `ssm:` to the parameter path. 
+
+If value is stored into `/my/parameter/path/value` SSM Parameter use this value:
+```
+ssm:/my/parameter/path/value
+```
+(support both `String` and `SecureString` parameter types)
+
+Stack parameter values are passed to Lambda functions environment variables, using [Middy SSM middleware](https://github.com/middyjs/middy/tree/master/packages/ssm) to evaluate values at runtime. Values threaded with this method are never stored in plain text, neither in Stack parameter of Lambda environment variable.
+
+Suggested parameters: 
+
+- GoogleAPIKey (String)
+- GoogleJWT (SecureString)
+- AlexaClientId (String)
+- AlexaClientSecret (SecureString)
+
 ## OAuth configurations
 
 Go to **Specify Details** section and fill the first section **OAuth Credentials**, a valid option could be an online string generator like [random-string-generator](http://www.unit-conversion.info/texttools/random-string-generator/) or using `pwgen` command:  
@@ -42,6 +61,8 @@ In order to report Thing's state changes is required to create a JWT token to us
 From the **Service account** list, select **New service account**, then in the **Service account name** field enter a name and in the **Service account ID** field enter a ID. From the **Role** list, select **Service Accounts > Service Account Token Creator** and for **Key type** select the **JSON** option.
 
 When click on **Create** button a download will start with the JWT token content, open that file and copy the content into **GoogleJWT** stack parameter.
+
+Use a tool like [JSON Minifier](https://codebeautify.org/jsonminifier) to minify the content and strip newlines into a single string value.
 
 ## Alexa configurations
 

@@ -3,12 +3,6 @@ These integration is created using Amazon Web Services using a complete serverle
 
 In order to deploy this application you need an AWS account, if you don't have one register at [AWS Console](https://aws.amazon.com/en/console/). All the application is described with a CloudFormation template, so is really easy to deploy it: just few clicks.
 
-## Deploy it!
-
-This integration is published to [AWS Serverless Application Repository](https://aws.amazon.com/it/serverless/serverlessrepo/).
-
-Login to [AWS Console](https://aws.amazon.com/en/console/) and follow [deploy steps](Infrastructure---Deploy).
-
 ## The infrastructure
 
 Application is organized into micro-services that communicate to each other with an synchronous interface (with API Gateway) and an asynchronous one (using EventBridge). Communication APIs are described using OpenAPI Specification (OAS) and stored in `resources` directories in two file `api.yaml` (API Gateway) and `events.yaml` (EventBridge).

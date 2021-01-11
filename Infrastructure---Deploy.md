@@ -1,6 +1,6 @@
 ## Deploy the application
 
-Click on [this link](https://console.aws.amazon.com/lambda/home#/create/app?applicationId=arn:aws:serverlessrepo:eu-west-1:597720084096:applications/eliot).
+Click on the link corresponding to your region from the [main repository's readme](https://github.com/daaru00/eliot#deploy) and follow the setup wizard.
 
 Otherwise open [AWS Serverless Application Repository](https://console.aws.amazon.com/serverlessrepo/home?region=eu-west-1#/available-applications) and search it using keyword "eliot"
 
